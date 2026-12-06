@@ -37,6 +37,7 @@
   // 2. Create the widget iframe container
   const iframe = document.createElement('iframe');
   iframe.id = 'easydev-chat-widget-frame';
+  iframe.title = 'EasyDev chat';
   iframe.src = `${baseUrl}/embed?${params.toString()}`;
   
   // Style the iframe as a small floating launcher initially
